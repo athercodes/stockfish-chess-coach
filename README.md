@@ -71,7 +71,7 @@ Press **?** in the app for keyboard shortcuts.
   match Chess.com or Lichess exactly.
 - No auto-update, and a full review can take a while on an older computer.
 
-## About this project
+## AI disclosure
 
 An early version (0.3.0), built with AI assistance (Claude Code). It works for my use case. Bug reports and
 pull requests are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md).
