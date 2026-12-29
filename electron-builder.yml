@@ -1,0 +1,46 @@
+appId: com.chesscoach.app
+productName: Chess Coach
+copyright: GPL-3.0-or-later
+directories:
+  buildResources: build
+  output: release
+# Only what the app needs at run time. The MCP server bundle is shipped OUTSIDE the asar archive
+# (extraResources) because the coach starts it as a separate process.
+files:
+  - out/**/*
+  - '!out/mcp/**'
+  - '!out/probe/**'
+  - package.json
+asar: true
+asarUnpack:
+  - resources/**
+extraResources:
+  - from: out/mcp
+    to: mcp
+    filter:
+      - server.cjs
+win:
+  executableName: Chess Coach
+  target:
+    - target: nsis
+      arch:
+        - x64
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  artifactName: Chess-Coach-${version}-setup.${ext}
+  shortcutName: Chess Coach
+  uninstallDisplayName: Chess Coach
+  createDesktopShortcut: true
+  deleteAppDataOnUninstall: false
+# Other platforms are not built unless asked for.
+mac:
+  entitlementsInherit: build/entitlements.mac.plist
+  notarize: false
+linux:
+  target:
+    - AppImage
+  category: Utility
+npmRebuild: false
+publish: null

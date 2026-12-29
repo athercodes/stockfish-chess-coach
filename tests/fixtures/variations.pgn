@@ -1,0 +1,6 @@
+[Event "Fixture: variations and comments"]
+[White "Alpha"]
+[Black "Beta"]
+[Result "*"]
+
+1. e4 e5 (1... c5 2. Nf3 d6 (2... Nc6 3. d4)) 2. Nf3 {develops and attacks e5} Nc6 3. Bb5 a6 *

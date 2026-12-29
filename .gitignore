@@ -1,0 +1,26 @@
+node_modules/
+out/
+dist/
+release/
+.env
+.env.*
+*.log
+# engine binaries and userData copies
+/engines/
+/userData/
+tests/.engine-cache/
+test-results/
+playwright-report/
+_to_delete/
+*.exe
+!resources/**/*.exe
+.claude/settings.local.json
+probe-output/
+test-results-packaged/
+release/
+test-results-live/
+_public/
+_archive/
+.eslintcache
+_live-test/
+_old-versions/
